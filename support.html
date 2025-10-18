@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support - PitStops</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>PitStops</h1>
+            <p class="tagline"><a href="index.html">← Back to Home</a></p>
+        </div>
+    </header>
+    <main class="container">
+        <section class="content">
+            <h1>Support</h1>
+            <h2>How to Use PitStops</h2>
+            <h3>Getting Started</h3>
+            <h4>1. Grant Permissions</h4>
+            <p>PitStops requires the following permissions to work properly:</p>
+            <ul>
+                <li><strong>Location (Always):</strong> Allows the app to monitor your location in the background and alert you when approaching saved stops</li>
+                <li><strong>Microphone:</strong> Enables voice commands for hands-free operation</li>
+                <li><strong>Speech Recognition:</strong> Converts your voice to text for commands like "pit stop"</li>
+            </ul>
+            <p>The app will request these permissions when you first launch it. You can also manage them in Settings → PitStops.</p>
+            <h4>2. Add Your Favorite Stops</h4>
+            <ul>
+                <li>Tap the "+" button to add a new pit stop</li>
+                <li>Enter the name of your favorite stop (e.g., "Buc-ee's", "Love's Travel Stop", "Cracker Barrel")</li>
+                <li>The app will search for matching locations when you're driving</li>
+            </ul>
+            <h3>While Driving</h3>
+            <h4>Automatic Monitoring</h4>
+            <ul>
+                <li>PitStops automatically monitors your location when you're driving 12+ mph</li>
+                <li>Every 60 seconds, it searches for your favorite stops within 5 miles</li>
+                <li>When matches are found, it announces them via audio (closest to farthest)</li>
+            </ul>
+            <h4>Voice Commands</h4>
+            <ul>
+                <li>After each announcement, the app listens for 3 seconds</li>
+                <li>Say <strong>"pit stop"</strong> to launch Apple Maps with directions</li>
+                <li>If you don't respond, it continues to the next announcement</li>
+            </ul>
+            <h4>Example Flow</h4>
+            <ol>
+                <li>App announces: "Dollar General is 0.1 miles away"</li>
+                <li>You say: "pit stop" → Apple Maps launches with directions</li>
+                <li>OR you stay silent → App continues: "Wards Grocery is 0.7 miles away"</li>
+            </ol>
+            <h3>Safety Features</h3>
+            <ul>
+                <li><strong>Speed Threshold:</strong> Only activates when driving 12+ mph</li>
+                <li><strong>Hands-Free:</strong> All interaction via voice commands</li>
+                <li><strong>Direction Aware:</strong> Only announces stops in your direction of travel</li>
+                <li><strong>Duplicate Prevention:</strong> Won't announce the same stop twice within 5 minutes</li>
+                <li><strong>Battery Efficient:</strong> Automatically pauses when stopped</li>
+            </ul>
+            <h3>Test Mode</h3>
+            <p>To test the app without driving:</p>
+            <ul>
+                <li>Tap "Bypass Speed Check" to disable the 12 mph requirement</li>
+                <li>Tap "Refresh Search Now" to manually search for nearby stops</li>
+                <li>This is useful for testing at home or while parked</li>
+            </ul>
+            <h3>Managing Your Stops</h3>
+            <h4>Editing Stops</h4>
+            <ul>
+                <li>Tap on any pit stop in the list to edit its name</li>
+                <li>Changes are saved automatically</li>
+            </ul>
+            <h4>Deleting Stops</h4>
+            <ul>
+                <li>Swipe left on any pit stop in the list</li>
+                <li>Tap the delete button</li>
+                <li>The stop will be removed immediately</li>
+            </ul>
+            <h2>Frequently Asked Questions</h2>
+            <h3>Why does the app need "Always" location access?</h3>
+            <p>PitStops needs to monitor your location in the background while you're driving to alert you when approaching your favorite stops. This is the core functionality of the app. All location data stays on your device and is never transmitted to external servers.</p>
+            <h3>Does PitStops drain my battery?</h3>
+            <p>PitStops is designed to be battery efficient. It automatically pauses location updates when you're stopped (below 12 mph) and only performs searches every 60 seconds while driving. Background location does use some battery, but the app minimizes this impact.</p>
+            <h3>Why am I not hearing announcements while driving?</h3>
+            <p>Check the following:</p>
+            <ul>
+                <li>Make sure you're driving at least 12 mph (check the speed indicator at the top)</li>
+                <li>Verify that your favorite stops are within 5 miles of your route</li>
+                <li>Ensure your device volume is turned up</li>
+                <li>Check that you haven't heard the same announcement in the last 5 minutes (duplicate prevention)</li>
+            </ul>
+            <h3>Can I use PitStops with CarPlay?</h3>
+            <p>CarPlay integration is planned for a future update. Currently, PitStops works in the background and announces via your device's speaker.</p>
+            <h3>What happens if I say "pit stop" by accident?</h3>
+            <p>Apple Maps will launch with directions to the announced location. You can simply close Maps and continue driving. The app will resume monitoring after you return from navigation.</p>
+            <h3>Where is my data stored?</h3>
+            <p>All your pit stop data is stored locally on your device using iOS SwiftData. Nothing is sent to external servers. See our <a href="privacy.html">Privacy Policy</a> for more details.</p>
+            <h3>Can I backup my pit stops?</h3>
+            <p>Pit stops are included in your device's iOS backup (iCloud or iTunes). Restoring from a backup will restore your saved stops.</p>
+            <h2>Troubleshooting</h2>
+            <h3>Location not updating</h3>
+            <ul>
+                <li>Go to Settings → PitStops → Location</li>
+                <li>Make sure "Always" is selected</li>
+                <li>Enable "Precise Location"</li>
+                <li>Restart the app</li>
+            </ul>
+            <h3>Voice commands not working</h3>
+            <ul>
+                <li>Go to Settings → PitStops</li>
+                <li>Make sure Microphone and Speech Recognition are enabled</li>
+                <li>Check that Siri is enabled in Settings → Siri & Search</li>
+                <li>Speak clearly and say "pit stop" (not "pitstop" or "pit-stop")</li>
+                <li>Restart the app</li>
+            </ul>
+            <h3>No audio announcements</h3>
+            <ul>
+                <li>Check your device volume</li>
+                <li>Make sure "Do Not Disturb" is off</li>
+                <li>Check that your device is not in silent mode</li>
+                <li>Restart the app</li>
+            </ul>
+            <h3>App crashes or freezes</h3>
+            <ul>
+                <li>Force quit the app and reopen it</li>
+                <li>Restart your device</li>
+                <li>Make sure you're running the latest version of iOS</li>
+                <li>Make sure you have the latest version of PitStops from the App Store</li>
+            </ul>
+            <h3>Periodic searches not running</h3>
+            <ul>
+                <li>Make sure you're driving at least 12 mph</li>
+                <li>Check that Background App Refresh is enabled: Settings → General → Background App Refresh → PitStops</li>
+                <li>Verify location permissions are set to "Always"</li>
+                <li>Restart the app</li>
+            </ul>
+            <h2>Contact</h2>
+            <p>For additional support or feedback, please contact us at:</p>
+            <p><strong>Email:</strong> gregaltonios@gmail.com</p>
+            <p>We typically respond within 1-2 business days.</p>
+            <h2>Feature Requests</h2>
+            <p>We're always looking to improve PitStops! If you have ideas for new features, please email us. Some features we're considering:</p>
+            <ul>
+                <li>CarPlay integration</li>
+                <li>Custom alert distances</li>
+                <li>Categories for different types of stops</li>
+                <li>Route planning with multiple stops</li>
+            </ul>
+        </section>
+    </main>
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 PitStops. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
