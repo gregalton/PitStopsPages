@@ -1,6 +1,6 @@
-# PitStops Pages
+# Quick Pit Pages
 
-Static website for PitStops iOS app - Privacy Policy and Support pages.
+Static website for Quick Pit iOS app - Privacy Policy and Support pages.
 
 ## Pages
 
@@ -19,4 +19,4 @@ Simply open `index.html` in a web browser to view locally.
 
 ## License
 
-© 2025 PitStops. All rights reserved.
+© 2025 Quick Pit. All rights reserved.
